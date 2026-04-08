@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Электронный журнал о науке и технологиях будущего"
+    />
+    <title>TechVision | Электронный журнал</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__container">
+        <div class="logo">Tech<span>Vision</span></div>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li><a href="#" class="nav__link">Наука</a></li>
+            <li><a href="#" class="nav__link">Гаджеты</a></li>
+            <li><a href="#" class="nav__link">ИИ</a></li>
+            <li><a href="#" class="nav__link">Космос</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero__container">
+          <div class="hero__content">
+            <span class="category-tag">Главное</span>
+            <h1 class="hero__title">
+              Колонизация Марса: почему это станет реальностью к 2030 году
+            </h1>
+            <p class="lead">
+              Мы изучили последние отчеты аэрокосмических агентств и поговорили
+              с инженерами, чтобы понять, как изменится жизнь человечества.
+            </p>
+            <div class="meta">
+              <span class="meta__author">Алексей Громов</span>
+              <time class="meta__date" datetime="2024-05-20">20 мая 2024</time>
+            </div>
+            <a href="#" class="btn">Читать статью</a>
+          </div>
+          <div class="hero__image">
+            <img
+              src="https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&q=80&w=800"
+              alt="Mars Mission"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="categories">
+        <div class="container">
+          <div class="categories__list">
+            <a href="#" class="cat-btn">Все</a>
+            <a href="#" class="cat-btn">Робототехника</a>
+            <a href="#" class="cat-btn">Биотехнологии</a>
+            <a href="#" class="cat-btn">Энергетика</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="latest-articles">
+        <div class="container">
+          <h2 class="section-title">Свежий выпуск</h2>
+          <div class="articles-grid">
+            <article class="card">
+              <figure class="card__image">
+                <img
+                  src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=400"
+                  alt="AI"
+                />
+              </figure>
+              <div class="card__content">
+                <span class="category-tag">ИИ</span>
+                <h3 class="card__title">Генеративные сети в искусстве</h3>
+                <p class="card__excerpt">
+                  Как нейросети меняют индустрию дизайна и что ждет художников в
+                  будущем.
+                </p>
+                <span class="card__author">Мария Ли</span>
+              </div>
+            </article>
+            <article class="card">
+              <figure class="card__image">
+                <img
+                  src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=400"
+                  alt="Tech"
+                />
+              </figure>
+              <div class="card__content">
+                <span class="category-tag">Гаджеты</span>
+                <h3 class="card__title">Прорыв в квантовых вычислениях</h3>
+                <p class="card__excerpt">
+                  Новый процессор выполнил задачу, на которую ушли бы тысячи
+                  лет.
+                </p>
+                <span class="card__author">Иван Петров</span>
+              </div>
+            </article>
+            <article class="card">
+              <figure class="card__image">
+                <img
+                  src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=400"
+                  alt="Data"
+                />
+              </figure>
+              <div class="card__content">
+                <span class="category-tag">Наука</span>
+                <h3 class="card__title">Тайны темной материи</h3>
+                <p class="card__excerpt">
+                  Ученые обнаружили странные колебания в глубоком космосе.
+                </p>
+                <span class="card__author">Д-р Смит</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about">
+        <div class="container about__container">
+          <div class="about__text">
+            <h2 class="section-title">О проекте</h2>
+            <p>
+              TechVision — это независимое издание о будущем, которое уже
+              наступило. Мы пишем для тех, кто хочет понимать механизмы
+              прогресса.
+            </p>
+            <blockquote>
+              «Наука — это не только знания, это способ мышления, который
+              определяет наше будущее».
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section class="subscribe">
+        <div class="container subscribe__container">
+          <h2 class="subscribe__title">Подпишитесь на дайджест</h2>
+          <form class="subscribe__form">
+            <input type="email" placeholder="Ваш email" required />
+            <button type="submit" class="btn">Подписаться</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__container">
+        <div class="footer__col">
+          <div class="logo">Tech<span>Vision</span></div>
+          <p>© 2024 Все права защищены</p>
+        </div>
+        <div class="footer__col">
+          <h4>Разделы</h4>
+          <ul>
+            <li><a href="#">Редакция</a></li>
+            <li><a href="#">Реклама</a></li>
+            <li><a href="#">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Соцсети</h4>
+          <div class="socials">
+            <a href="#">Telegram</a>
+            <a href="#">VK</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
